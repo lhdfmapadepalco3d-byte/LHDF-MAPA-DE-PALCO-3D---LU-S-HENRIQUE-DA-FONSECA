@@ -13,3 +13,6 @@ Você pode ver demonstrações práticas das ferramentas e acessar os links de t
 • Instagram e Threads: Atualizações, novidades sobre integração com Resolume e links de acesso na bio do perfil @luishenriquedafonseca.
 
 LHDF-Mapa-de-Palco-3D-Instalador-1.8.0.exe - windowns
+
+LHDF-Mapa-de-Palco-3D-1.8.0-Mac-x64.dmg -mac
+LHDF-Mapa-de-Palco-3D-1.8.0-Mac-arm64.dmg - mac
