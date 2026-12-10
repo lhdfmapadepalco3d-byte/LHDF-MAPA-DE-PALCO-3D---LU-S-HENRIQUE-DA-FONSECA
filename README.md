@@ -11,3 +11,5 @@ Onde acompanhar e acessar
 Você pode ver demonstrações práticas das ferramentas e acessar os links de teste ou download diretamente nos canais oficiais do desenvolvedor:
 • YouTube: Vídeos curtos mostrando funcionalidades específicas, como o alinhamento de subs no LHDF Mapa de Palco 3D.
 • Instagram e Threads: Atualizações, novidades sobre integração com Resolume e links de acesso na bio do perfil @luishenriquedafonseca.
+
+LHDF-Mapa-de-Palco-3D-Instalador-1.8.0.exe - windowns
